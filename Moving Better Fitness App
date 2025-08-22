@@ -1,0 +1,36 @@
+moving-better-fitness/
+│
+├── README.md                # Project overview, setup instructions
+├── LICENSE                  # Open source or proprietary license
+├── .gitignore               # Ignore build/node_modules/env files
+├── .github/                 # GitHub-specific workflows & templates
+│   ├── ISSUE_TEMPLATE/      
+│   │   ├── bug_report.md
+│   │   ├── feature_request.md
+│   └── workflows/           # GitHub Actions (CI/CD)
+│       └── ci.yml
+│
+├── mobile/                  # React Native (Expo) app code
+│   ├── src/
+│   │   ├── components/      # Reusable UI (buttons, inputs, charts)
+│   │   ├── screens/         # Home, Workouts, Nutrition, Profile
+│   │   ├── navigation/      # React Navigation setup
+│   │   ├── services/        # API calls, authentication
+│   │   └── utils/           # Helper functions
+│   ├── App.tsx              # Entry point
+│   └── package.json
+│
+├── backend/                 # API + DB layer (Node.js/Express or FastAPI)
+│   ├── src/
+│   │   ├── models/          # User, Workout, Meal, NutritionLog
+│   │   ├── routes/          # REST/GraphQL endpoints
+│   │   ├── controllers/
+│   │   ├── middleware/      # Auth, validation
+│   │   └── utils/
+│   ├── index.ts             # App entry
+│   └── package.json
+│
+└── docs/                    # Documentation
+    ├── architecture.md
+    ├── api-spec.md
+    └── roadmap.md
